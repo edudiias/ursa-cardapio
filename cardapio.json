@@ -24,7 +24,7 @@
       "nome": "Rodízio – Quartas e quintas",
       "descricao": "Comidas à vontade durante todo o funcionamento da cozinha, sem limite de tempo.\n\nITENS INCLUSOS:\n• Espetinho de bananinha\n• Espetinho de coração\n• Espetinho de sobrecoxa de frango\n• Pão de alho\n• Caldinho de feijão\n• Caldinho de camarão\n• Caldinho de tomate assado\n• Batata frita\n• Pastel (unidade)\n\nValor por pessoa. Sem quantidade mínima de participantes. Para aderir ao rodízio, todos os integrantes da mesa devem participar. Não é permitido compartilhar itens do rodízio com não participantes. Bebidas cobradas à parte.",
       "preco": "R$ 69,90",
-      "ativo": true
+      "ativo": false
     },
     {
       "id": "rodizio-dezembro-sex-sab-2026",
@@ -32,7 +32,7 @@
       "nome": "Rodízio – Sextas e sábados",
       "descricao": "Comidas à vontade durante todo o funcionamento da cozinha, sem limite de tempo.\n\nITENS INCLUSOS:\n• Espetinho de bananinha\n• Espetinho de coração\n• Espetinho de sobrecoxa de frango\n• Pão de alho\n• Caldinho de feijão\n• Caldinho de camarão\n• Caldinho de tomate assado\n• Batata frita\n• Pastel (unidade)\n\nValor por pessoa. Sem quantidade mínima de participantes. Para aderir ao rodízio, todos os integrantes da mesa devem participar. Não é permitido compartilhar itens do rodízio com não participantes. Bebidas cobradas à parte.",
       "preco": "R$ 79,90",
-      "ativo": true
+      "ativo": false
     },
     {
       "id": "produto-001",
@@ -64,7 +64,7 @@
       "nome": "PARMEGIANA PETISCO",
       "descricao": "Parmegiana de carne com molho de tomate da casa e queijo mussarela gratinado. Acompanha fritas da casa.",
       "preco": "R$ 60,00",
-      "ativo": true
+      "ativo": false
     },
     {
       "id": "produto-005",
@@ -152,7 +152,7 @@
       "nome": "PARMEGIANA PETISCO",
       "descricao": "Parmegiana de carne com molho de tomate da casa e queijo mussarela gratinado. Acompanha fritas da casa",
       "preco": "R$ 48,00",
-      "ativo": true
+      "ativo": false
     },
     {
       "id": "produto-016",
@@ -480,7 +480,7 @@
       "nome": "Espetinho Bananinha",
       "descricao": "Filé de costela (bananinha) na brasa, acompanha farofa e vinagrete",
       "preco": "R$ 20,00",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "produto-3e33f4bc-3c72-499c-821b-506383c1e8e3",
@@ -488,7 +488,7 @@
       "nome": "Espetinho de Cupim com cebola",
       "descricao": "Cubos de cupim assado intercalado com cebola, finalizado na brasa, acompanha farofa e vinagrete.",
       "preco": "R$ 24,00",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "produto-335d2323-aaf2-4c12-9e16-6828f1a2ecb9",
@@ -496,7 +496,7 @@
       "nome": "Espetinho de Sobrecoxa de frango",
       "descricao": "Sobrecoxa de frango desossada, na brasa. Acompanha farofa e vinagrete",
       "preco": "R$ 20,00",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "produto-e7b89bfe-ee85-45cd-8f79-dcac1f3c048c",
@@ -504,7 +504,7 @@
       "nome": "Espetinho de Coração de galinha",
       "descricao": "Coração de galinha marinado, assado na brasa. Acompanha farofa e vinagrete",
       "preco": "R$ 18,00",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "produto-ec7a2735-a0fb-4910-bc10-2a59d5d42f97",
@@ -512,7 +512,7 @@
       "nome": "Pão de Alho",
       "descricao": "Pão francês, creme de alho com queijos muçarela, azul e parmesão. Finalizado na brasa",
       "preco": "R$ 15,00",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "produto-1e1f344b-3bfd-477b-86fa-97a78cfe0412",
