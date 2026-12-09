@@ -3,7 +3,7 @@
   "categorias": [
     "RODÍZIO DE DEZEMBRO",
     "NOVIDADES",
-    "MATINÉ ATÉ AS 20H!",
+    "PIRANGUEIRA A NOITE TODA!",
     "DRINKS AUTORAIS",
     "DRINKS CLÁSSICOS",
     "CAIPIRINHAS",
@@ -24,7 +24,7 @@
       "nome": "Rodízio – Quartas e quintas",
       "descricao": "Comidas à vontade durante todo o funcionamento da cozinha, sem limite de tempo.\n\nITENS INCLUSOS:\n• Espetinho de bananinha\n• Espetinho de coração\n• Linguiça toscana\n• Espetinho de sobrecoxa de frango\n• Pão de alho\n• Caldinho de feijão\n• Caldinho de camarão\n• Caldinho de tomate assado\n• Batata frita\n• Pastel (unidade)\n\nValor por pessoa. Sem quantidade mínima de participantes. Para aderir ao rodízio, todos os integrantes da mesa devem participar. Não é permitido compartilhar itens do rodízio com não participantes. Bebidas cobradas à parte.",
       "preco": "R$ 69,90",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "rodizio-dezembro-sex-sab-2026",
@@ -64,7 +64,7 @@
       "nome": "PARMEGIANA PETISCO",
       "descricao": "Parmegiana de carne com molho de tomate da casa e queijo mussarela gratinado. Acompanha fritas da casa.",
       "preco": "R$ 60,00",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "produto-005",
@@ -92,7 +92,7 @@
     },
     {
       "id": "produto-008",
-      "categoria": "MATINÉ ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "CALDINHOS POR R$13",
       "descricao": "Tomate Feijoada",
       "preco": "R$ 13,00",
@@ -100,7 +100,7 @@
     },
     {
       "id": "produto-009",
-      "categoria": "MATINÉ ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "Batata frita de verdade",
       "descricao": "Tradicional batata frita da casa, com paprica, acompanha ketchup da casa",
       "preco": "R$ 24,00",
@@ -108,7 +108,7 @@
     },
     {
       "id": "produto-010",
-      "categoria": "MATINÉ ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "Hamburguesa",
       "descricao": "Blend artesanal de 130g de carne bovina feito na casa, queijo cheddar e pão brioche. Acompanha ketchup, mostarda e picles de pepino também produzidos artesanalmente na casa, além de cebola roxa e tomate.",
       "preco": "R$ 29,00",
@@ -116,7 +116,7 @@
     },
     {
       "id": "produto-011",
-      "categoria": "MATINÉ ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "CAIPIRINHA LIMÃO",
       "descricao": "",
       "preco": "R$ 16,00",
@@ -124,7 +124,7 @@
     },
     {
       "id": "produto-012",
-      "categoria": "MATINÉ ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "GIN TÔNICA",
       "descricao": "",
       "preco": "R$ 20,00",
@@ -132,7 +132,7 @@
     },
     {
       "id": "produto-013",
-      "categoria": "MATINÉ ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "MOSCOW MULE",
       "descricao": "",
       "preco": "R$ 20,00",
@@ -140,7 +140,7 @@
     },
     {
       "id": "produto-014",
-      "categoria": "MATINÉ ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "CROQUETAS",
       "descricao": "Consultar disponíveis",
       "preco": "R$ 15,00",
@@ -148,11 +148,11 @@
     },
     {
       "id": "produto-015",
-      "categoria": "MATINÉ ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "PARMEGIANA PETISCO",
       "descricao": "Parmegiana de carne com molho de tomate da casa e queijo mussarela gratinado. Acompanha fritas da casa",
       "preco": "R$ 48,00",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "produto-016",
@@ -472,7 +472,7 @@
       "nome": "PIZZAS",
       "descricao": "CONSULTE SABORES DISPONIVEIS",
       "preco": "R$ 49,00",
-      "ativo": true
+      "ativo": false
     },
     {
       "id": "produto-c92cce00-e40a-4988-bfc4-4d4330574924",
@@ -480,7 +480,7 @@
       "nome": "Espetinho Bananinha",
       "descricao": "Filé de costela (bananinha) na brasa, acompanha farofa e vinagrete",
       "preco": "R$ 20,00",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "produto-3e33f4bc-3c72-499c-821b-506383c1e8e3",
@@ -488,7 +488,7 @@
       "nome": "Espetinho de Cupim com cebola",
       "descricao": "Cubos de cupim assado intercalado com cebola, finalizado na brasa, acompanha farofa e vinagrete.",
       "preco": "R$ 24,00",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "produto-335d2323-aaf2-4c12-9e16-6828f1a2ecb9",
@@ -496,7 +496,7 @@
       "nome": "Espetinho de Sobrecoxa de frango",
       "descricao": "Sobrecoxa de frango desossada, na brasa. Acompanha farofa e vinagrete",
       "preco": "R$ 20,00",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "produto-e7b89bfe-ee85-45cd-8f79-dcac1f3c048c",
@@ -504,7 +504,7 @@
       "nome": "Espetinho de Coração de galinha",
       "descricao": "Coração de galinha marinado, assado na brasa. Acompanha farofa e vinagrete",
       "preco": "R$ 18,00",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "produto-ec7a2735-a0fb-4910-bc10-2a59d5d42f97",
@@ -512,11 +512,11 @@
       "nome": "Pão de Alho",
       "descricao": "Pão francês, creme de alho com queijos muçarela, azul e parmesão. Finalizado na brasa",
       "preco": "R$ 15,00",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "produto-1e1f344b-3bfd-477b-86fa-97a78cfe0412",
-      "categoria": "MATINÉ ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "Caipirosca limão",
       "descricao": "",
       "preco": "R$ 16,00",
@@ -524,7 +524,7 @@
     },
     {
       "id": "produto-cdc55712-5d34-411c-b8fe-82dac4f1536b",
-      "categoria": "MATINÉ ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "SPATEN 600",
       "descricao": "",
       "preco": "R$ 16,00",
