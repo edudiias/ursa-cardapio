@@ -3,7 +3,7 @@
   "categorias": [
     "RODÍZIO DE DEZEMBRO",
     "NOVIDADES",
-    "MATINÉ ATÉ AS 20H!",
+    "MATINÉ ATÉ AS 20H",
     "DRINKS AUTORAIS",
     "DRINKS CLÁSSICOS",
     "CAIPIRINHAS",
@@ -32,7 +32,7 @@
       "nome": "Rodízio – Sextas e sábados",
       "descricao": "Comidas à vontade durante todo o funcionamento da cozinha, sem limite de tempo.\n\nITENS INCLUSOS:\n• Espetinho de bananinha\n• Espetinho de coração\n• Linguiça toscana\n• Espetinho de sobrecoxa de frango\n• Pão de alho\n• Caldinho de feijão\n• Caldinho de camarão\n• Caldinho de tomate assado\n• Batata frita\n• Pastel (unidade)\n\nValor por pessoa. Sem quantidade mínima de participantes. Para aderir ao rodízio, todos os integrantes da mesa devem participar. Não é permitido compartilhar itens do rodízio com não participantes. Bebidas cobradas à parte.",
       "preco": "R$ 79,90",
-      "ativo": true
+      "ativo": false
     },
     {
       "id": "produto-001",
@@ -472,7 +472,7 @@
       "nome": "PIZZAS",
       "descricao": "CONSULTE SABORES DISPONIVEIS",
       "preco": "R$ 49,00",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "produto-c92cce00-e40a-4988-bfc4-4d4330574924",
