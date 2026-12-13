@@ -40,7 +40,7 @@
       "nome": "EMPANADA",
       "descricao": "Empanada estilo Argentina com massa feita com farinha de trigo e banha. Recheada com carne picada na ponta da faca, Sofrito, vinho e uvas passas.\nAcompanha Chimichurri da casa",
       "preco": "R$ 18,00",
-      "ativo": true
+      "ativo": false
     },
     {
       "id": "produto-002",
