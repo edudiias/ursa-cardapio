@@ -3,7 +3,7 @@
   "categorias": [
     "RODÍZIO DE DEZEMBRO",
     "NOVIDADES",
-    "MATINÉ SEXTA E SÁBADO ATÉ AS 20H!",
+    "PIRANGUEIRA A NOITE TODA!",
     "DRINKS AUTORAIS",
     "DRINKS CLÁSSICOS",
     "CAIPIRINHAS",
@@ -24,7 +24,7 @@
       "nome": "Rodízio – Quartas e quintas",
       "descricao": "Comidas à vontade durante todo o funcionamento da cozinha, sem limite de tempo.\n\n\n\nITENS INCLUSOS:\n• Espetinho de bananinha\n• Espetinho de coração\n• Espetinho de sobrecoxa de frango\n• Pão de alho\n• Caldinho de feijão\n• Caldinho de camarão\n• Caldinho de tomate assado\n• Batata frita\n• Pastel (unidade)\n\n\n\nValor por pessoa. Sem quantidade mínima de participantes. Para aderir ao rodízio, todos os integrantes da mesa devem participar. Não é permitido compartilhar itens do rodízio com não participantes. Bebidas cobradas à parte.",
       "preco": "R$ 69,90",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "rodizio-dezembro-sex-sab-2026",
@@ -88,7 +88,7 @@
       "nome": "Dupla de pasteis",
       "descricao": "2 pastéis, sabor creme de milho com mussarela e gorgonzola.",
       "preco": "R$ 18,00",
-      "ativo": false
+      "ativo": true
     },
     {
       "id": "produto-008",
@@ -100,7 +100,7 @@
     },
     {
       "id": "produto-009",
-      "categoria": "MATINÉ SEXTA E SÁBADO ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "Batata frita de verdade",
       "descricao": "Tradicional batata frita da casa, com paprica, acompanha ketchup da casa",
       "preco": "R$ 24,00",
@@ -108,7 +108,7 @@
     },
     {
       "id": "produto-010",
-      "categoria": "MATINÉ SEXTA E SÁBADO ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "Hamburguesa",
       "descricao": "Blend artesanal de 130g de carne bovina feito na casa, queijo cheddar e pão brioche. Acompanha ketchup, mostarda e picles de pepino também produzidos artesanalmente na casa, além de cebola roxa e tomate.",
       "preco": "R$ 29,00",
@@ -116,7 +116,7 @@
     },
     {
       "id": "produto-011",
-      "categoria": "MATINÉ SEXTA E SÁBADO ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "CAIPIRINHA LIMÃO",
       "descricao": "",
       "preco": "R$ 16,00",
@@ -124,7 +124,7 @@
     },
     {
       "id": "produto-012",
-      "categoria": "MATINÉ SEXTA E SÁBADO ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "GIN TÔNICA",
       "descricao": "",
       "preco": "R$ 20,00",
@@ -132,7 +132,7 @@
     },
     {
       "id": "produto-013",
-      "categoria": "MATINÉ SEXTA E SÁBADO ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "MOSCOW MULE",
       "descricao": "",
       "preco": "R$ 20,00",
@@ -140,7 +140,7 @@
     },
     {
       "id": "produto-014",
-      "categoria": "MATINÉ SEXTA E SÁBADO ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "CROQUETAS",
       "descricao": "Consultar disponíveis",
       "preco": "R$ 15,00",
@@ -148,7 +148,7 @@
     },
     {
       "id": "produto-015",
-      "categoria": "MATINÉ SEXTA E SÁBADO ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "PARMEGIANA PETISCO",
       "descricao": "Parmegiana de carne com molho de tomate da casa e queijo mussarela gratinado. Acompanha fritas da casa",
       "preco": "R$ 48,00",
@@ -472,7 +472,7 @@
       "nome": "PIZZAS",
       "descricao": "CONSULTE SABORES DISPONIVEIS",
       "preco": "R$ 49,00",
-      "ativo": true
+      "ativo": false
     },
     {
       "id": "produto-c92cce00-e40a-4988-bfc4-4d4330574924",
@@ -516,7 +516,7 @@
     },
     {
       "id": "produto-1e1f344b-3bfd-477b-86fa-97a78cfe0412",
-      "categoria": "MATINÉ SEXTA E SÁBADO ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "Caipirosca",
       "descricao": "",
       "preco": "R$ 16,00",
@@ -524,7 +524,7 @@
     },
     {
       "id": "produto-cdc55712-5d34-411c-b8fe-82dac4f1536b",
-      "categoria": "MATINÉ SEXTA E SÁBADO ATÉ AS 20H!",
+      "categoria": "PIRANGUEIRA A NOITE TODA!",
       "nome": "SPATEN 600",
       "descricao": "",
       "preco": "R$ 16,00",
